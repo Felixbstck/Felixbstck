@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Felixbstck
-- 👀 I’m interested in programming - Technologies learned: C, Python, SQL, JavaScript, HTML + CSS, Git 
-- 🌱 Computer Sciences Student
-- 💞️ I’m looking to collaborate on anything, my current github repos are private but I do have a few projects in mind for next year
+- 👀 I’m interested in programming - Technologies learned: C, Java, React, Python, FastAPI, SQL, Docker, JavaScript, HTML + CSS, Git 
+- 🌱 Computer Sciences Graduate
 - 📫 How to reach me 
 
 <!---
