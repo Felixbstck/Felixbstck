@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Felixbstck
-- 👀 I’m interested in programming - Technologies learned: C, Java, React, Python, FastAPI, SQL, Docker, JavaScript, HTML + CSS, Git 
+- 👀 I’m interested in programming - Technologies learned: C, Java, React, Python, FastAPI, SQL, Docker, JavaScript, HTML + CSS, Git
+- Notable projects: summarAise, Hex Game, Conway's Game of Life
 - 🌱 Computer Sciences Graduate
-- 📫 How to reach me 
 
 <!---
 Felixbstck/Felixbstck is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
